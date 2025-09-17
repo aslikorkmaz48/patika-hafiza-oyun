@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gelişmiş Hafıza Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🧠 Hafıza Oyunu</h1>
+
+    <div class="controls">
+        <label for="boardSize">Oyun Boyutu: </label>
+        <select id="boardSize">
+      <option value="4x3">4 x 3</option>
+      <option value="4x4">4 x 4</option>
+      <option value="6x6">6 x 6</option>
+    </select>
+        <button id="restart">Restart</button>
+    </div>
+
+    <div class="stats">
+        <p>Hamleler: <span id="moves">0</span></p>
+        <p>Zaman: <span id="timer">0</span> sn</p>
+        <p>En İyi Skor: <span id="bestScore">-</span></p>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
